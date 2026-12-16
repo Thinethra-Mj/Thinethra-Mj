@@ -1,11 +1,6 @@
-##👩‍💻 About Me:
-
-<!--
-**Thinethra-Mj/Thinethra-Mj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 <div align="center">
-
 <p>
+  <h2>Thinethra Manjari Bhagya</h2>
   <b>Computing & Information Systems Undergraduate</b>
 </p>
 
